@@ -2,6 +2,8 @@
 Just a repo for setting up freeGLUT and testing OpenGL apps.  
 It's a pain to setup its dev env so here's a barebones setup.
 
+![preview.png](preview.png)
+
 ## Setup
 1. GNU make and build tools: `sudo apt install build-essential libxmu-dev libxi-dev libgl-dev binutils`
 2. GLEW packages: `sudo apt install glew-utils libglew2.2 libglewmx-dev libglewmx1.13`
